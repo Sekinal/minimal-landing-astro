@@ -1,43 +1,76 @@
-# Astro Starter Kit: Minimal
+# Astro.js + Tailwind CSS Landing Page Template
 
-```sh
-npm create astro@latest -- --template minimal
+A performant, beautiful landing page template built with Astro and Tailwind CSS, optimized for SEO.
+
+## Features
+
+- **Fast & Lightweight**: Built with Astro for optimal performance and minimal JavaScript
+- **Fully Responsive**: Looks great on all devices from mobile to desktop
+- **SEO Optimized**: Comprehensive meta tags and semantic HTML for better search rankings
+- **Modern Design**: Clean, minimal design using Tailwind CSS utility classes
+- **Easy to Customize**: Simple structure that's easy to modify and extend
+
+## Getting Started
+
+1. Clone or download this template
+2. Install dependencies:
+   ```bash
+   npm install
+   ```
+3. Start the development server:
+   ```bash
+   npm run dev
+   ```
+4. Open your browser to http://localhost:4321
+
+## Building for Production
+
+To create a production build:
+
+```bash
+npm run build
 ```
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+The output will be in the `dist/` directory.
 
-## 🚀 Project Structure
+## Customization
 
-Inside of your Astro project, you'll see the following folders and files:
+- Edit `src/pages/index.astro` to change the content
+- Modify `src/styles/global.css` to add custom CSS
+- Update meta tags in the `<head>` section of `src/pages/index.astro`
+- Replace the favicon in `public/favicon.svg`
 
-```text
-/
-├── public/
-├── src/
-│   └── pages/
-│       └── index.astro
-└── package.json
-```
+## Key Components
 
-Astro looks for `.astro` or `.md` files in the `src/pages/` directory. Each page is exposed as a route based on its file name.
+1. **Header**: Navigation bar with logo and menu items
+2. **Hero Section**: Main headline with call-to-action buttons
+3. **Features Section**: Three-column feature showcase
+4. **Call-to-Action**: Prominent section to encourage user action
+5. **Footer**: Copyright information and additional links
 
-There's nothing special about `src/components/`, but that's where we like to put any Astro/React/Vue/Svelte/Preact components.
+## SEO Features
 
-Any static assets, like images, can be placed in the `public/` directory.
+- Primary meta tags (title, description, keywords)
+- Open Graph tags for social sharing
+- Twitter card tags
+- Canonical URL
+- Robots meta tag
+- Language and revisit-after meta tags
 
-## 🧞 Commands
+## Performance Optimizations
 
-All commands are run from the root of the project, from a terminal:
+- HTML compression
+- Asset optimization
+- Prefetching for improved navigation
+- Image optimization service
+- Efficient CSS with Tailwind
 
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `npm install`             | Installs dependencies                            |
-| `npm run dev`             | Starts local dev server at `localhost:4321`      |
-| `npm run build`           | Build your production site to `./dist/`          |
-| `npm run preview`         | Preview your build locally, before deploying     |
-| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `npm run astro -- --help` | Get help using the Astro CLI                     |
+## Technologies Used
 
-## 👀 Want to learn more?
+- [Astro](https://astro.build/)
+- [Tailwind CSS](https://tailwindcss.com/)
+- [Node.js](https://nodejs.org/)
 
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+## License
+
+This template is open source and available under the [MIT License](LICENSE).
